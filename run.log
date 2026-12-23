@@ -1,0 +1,10 @@
+Input directory : data
+Output directory: output
+Box filter mask : 5x5 (radius 2)
+Images found    : 257
+CUDA device     : NVIDIA L4
+Pass 1: filtered 257 images (17.0 MPixels) in 90.696 ms
+First image mean before: 54.78, after: 54.31
+Verification vs CPU reference (first image): max abs diff = 1, pixels with diff > 1 = 0
+Verification PASSED
+Wrote 257 filtered images to output
